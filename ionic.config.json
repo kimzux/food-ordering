@@ -1,0 +1,8 @@
+{
+  "name": "food-ordering",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite",
+  "id": "ebe287e4"
+}
